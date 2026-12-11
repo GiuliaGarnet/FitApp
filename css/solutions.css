@@ -89,7 +89,7 @@ body {
     position: relative;
 }
 
-/*MODIFICA COLORE SFONDO E TAB BORDO ARANCIONE, CHIEDERE PERCHE CHILD 3 E NON 2*/
+/*MODIFICA COLORE SFONDO E TAB BORDO ARANCIONE, CHIEDERE PERCHE CHILD 3 E NON 2, INSERENDO 2 MI COLORA LA TAB CARDIO MATTUTINO? */
 .workout-plan:nth-child(3) {
     background-color: yellow;
     border-left: 5px solid orange;
@@ -148,6 +148,17 @@ body {
     padding: 15px;
     border-radius: 8px;
     border-left: 4px solid #bdc3c7;
+}
+
+.exercise-item:nth-child(1) {
+    background-color: rgb(194, 255, 170);
+    border-left: 5px solid green;
+
+}
+
+.exercise-item:nth-child(4) {
+    background-color: rgb(194, 255, 170);
+    border-left: 5px solid green
 }
 
 .exercise-name {
