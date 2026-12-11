@@ -150,6 +150,7 @@ body {
     border-left: 4px solid #bdc3c7;
 }
 
+/*TENUTI SEPARATI FIGLI 1-4 PERCHE INSIEME ON FUNZIONANO?*/
 .exercise-item:nth-child(1) {
     background-color: rgb(194, 255, 170);
     border-left: 5px solid green;
