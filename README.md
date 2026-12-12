@@ -12,16 +12,16 @@ Aggiungere un bordo arancione a sinistra (5px) e Cambiare lo sfondo in un giallo
 
 Il primo e ultimo esercizio nella lista devono avere il bordo sinistro verde e sfondo verde molto chiaro
 
-4-5. 🎯 Focus sui campi input
+4-5. 🎯 Focus sui campi input✅
 
 Quando un campo input o select riceve il focus, deve avere bordo blu e ombra blu
 
-6. 🔘 Miglioramenti al button
+6. 🔘 Miglioramenti al button✅
 
 Il button "Salva Obiettivi" deve sollevarsi di 2px quando ci passi sopra il mouse
 Cambiare anche il colore di sfondo e Aggiungere un'ombra blu
 
-7. 📊 Percentuale nella barra di progresso
+7. 📊 Percentuale nella barra di progresso✅
 
 Mostra "65%" in bianco dentro la barra di progresso, allineato a destra
 
@@ -32,7 +32,7 @@ Il primo link della navigazione deve apparire sempre "attivo" (come se fosse la 
 
 ## Ultra bonus: richiedono ::before e ::after
 
-10. 🌟 Evidenziare la terza stat card
+10. 🌟 Evidenziare la terza stat card✅
 
 Cambiare lo sfondo della terza carta statistiche (minuti di allenamento) con un gradiente blu-viola (non è necessario che sia identica allo screenshot di soluzione) e testo bianco
 
